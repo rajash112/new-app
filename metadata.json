@@ -1,0 +1,6 @@
+{
+  "name": "Cartoonizer",
+  "description": "Convert your images into animated cartoon art style with customizable brushes, retro speech bubbles, and instant magical filters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

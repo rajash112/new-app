@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Comic Splat/Burst Shadow -->
+    <path
+        android:fillColor="#100F2C"
+        android:pathData="M54,16 L65,31 L80,24 L79,41 L94,44 L83,57 L90,72 L74,70 L68,85 L54,77 L40,85 L34,70 L18,72 L25,57 L14,44 L29,41 L28,24 L43,31 Z" />
+    
+    <!-- Outer Comic Splat/Burst Foreground (Bright Yellow) -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M54,20 L63,33 L77,27 L75,42 L89,45 L79,57 L85,71 L71,69 L65,82 L54,75 L43,82 L37,69 L23,71 L29,57 L19,45 L33,42 L31,27 L45,33 Z" />
+
+    <!-- Big Central Comic Star (White with outline) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1E1B4B"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M54,30 L60,44 L75,44 L63,53 L67,67 L54,58 L41,67 L45,53 L33,44 L48,44 Z" />
+
+    <!-- Diagonal Wizard Paintbrush -->
+    <!-- Handle (Wooden Brown) -->
+    <path
+        android:fillColor="#B45309"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:pathData="M24,84 L44,64 L48,68 L28,88 Z" />
+    <!-- Ferrule (Silver metal) -->
+    <path
+        android:fillColor="#9CA3AF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:pathData="M44,64 L48,60 L52,64 L48,68 Z" />
+    <!-- Brush Tip (Cyan magic paint) -->
+    <path
+        android:fillColor="#06B6D4"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:pathData="M48,60 C49,57 52,54 55,54 C55,54 53,59 50,62 L48,60 Z" />
+
+    <!-- Mini Magic sparkles -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M78,35 L80,38 L83,35 L80,32 Z" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M30,58 L32,61 L35,58 L32,55 Z" />
+</vector>
